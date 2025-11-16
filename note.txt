@@ -1,0 +1,2 @@
+go version --> to check the version of go
+go run file_name --> to run go file
